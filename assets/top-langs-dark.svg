@@ -1,44 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="184" viewBox="0 0 420 184" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
   <title id="title">Top languages</title>
-  <desc id="desc">Top languages for Saladin2020: TypeScript 60.9%, JavaScript 12.6%, CSS 5.4%, GDScript 4.5%, Rust 4.4%, Python 4.3%, PHP 3.8%, C# 1.9%.</desc>
+  <desc id="desc">Top languages for Saladin2020: TypeScript 53.8%, JavaScript 13.2%, Go 6.9%, CSS 5.6%, GDScript 4.0%, Rust 3.9%, Python 3.8%, PHP 3.4%.</desc>
     <text x="16" y="20" fill="#e6edf3" font-size="15" font-weight="600" text-anchor="start" dominant-baseline="middle">Most Used Languages</text>
   <defs>
     <clipPath id="lang-bar"><rect x="16" y="38" width="388" height="8" rx="4" ry="4"/></clipPath>
   </defs>
   <g clip-path="url(#lang-bar)">
-    <rect x="16.00" y="38" width="236.14" height="8" fill="#3178c6"/>
-    <rect x="252.14" y="38" width="49.07" height="8" fill="#f1e05a"/>
-    <rect x="301.21" y="38" width="20.97" height="8" fill="#563d7c"/>
-    <rect x="322.18" y="38" width="17.61" height="8" fill="#0969da"/>
-    <rect x="339.79" y="38" width="17.26" height="8" fill="#dea584"/>
-    <rect x="357.04" y="38" width="16.53" height="8" fill="#3572A5"/>
-    <rect x="373.58" y="38" width="14.82" height="8" fill="#4F5D95"/>
-    <rect x="388.40" y="38" width="7.34" height="8" fill="#178600"/>
-    <rect x="395.74" y="38" width="8.26" height="8" fill="#30363d"/>
+    <rect x="16.00" y="38" width="208.90" height="8" fill="#3178c6"/>
+    <rect x="224.90" y="38" width="51.14" height="8" fill="#f1e05a"/>
+    <rect x="276.04" y="38" width="26.77" height="8" fill="#00ADD8"/>
+    <rect x="302.81" y="38" width="21.85" height="8" fill="#563d7c"/>
+    <rect x="324.67" y="38" width="15.58" height="8" fill="#0969da"/>
+    <rect x="340.24" y="38" width="15.27" height="8" fill="#dea584"/>
+    <rect x="355.51" y="38" width="14.63" height="8" fill="#3572A5"/>
+    <rect x="370.14" y="38" width="13.11" height="8" fill="#4F5D95"/>
+    <rect x="383.25" y="38" width="20.75" height="8" fill="#30363d"/>
   </g>
   <circle cx="21" cy="70" r="4.5" fill="#3178c6"/>
     <text x="32" y="70" fill="#e6edf3" font-size="13" font-weight="500" text-anchor="start" dominant-baseline="middle">TypeScript</text>
-    <text x="202" y="70" fill="#8b949e" font-size="12" font-weight="400" text-anchor="end" dominant-baseline="middle">60.9%</text>
+    <text x="202" y="70" fill="#8b949e" font-size="12" font-weight="400" text-anchor="end" dominant-baseline="middle">53.8%</text>
   <circle cx="223" cy="70" r="4.5" fill="#f1e05a" stroke="#6e7681" stroke-width="1"/>
     <text x="234" y="70" fill="#e6edf3" font-size="13" font-weight="500" text-anchor="start" dominant-baseline="middle">JavaScript</text>
-    <text x="404" y="70" fill="#8b949e" font-size="12" font-weight="400" text-anchor="end" dominant-baseline="middle">12.6%</text>
-  <circle cx="21" cy="98" r="4.5" fill="#563d7c"/>
-    <text x="32" y="98" fill="#e6edf3" font-size="13" font-weight="500" text-anchor="start" dominant-baseline="middle">CSS</text>
-    <text x="202" y="98" fill="#8b949e" font-size="12" font-weight="400" text-anchor="end" dominant-baseline="middle">5.4%</text>
-  <circle cx="223" cy="98" r="4.5" fill="#0969da"/>
-    <text x="234" y="98" fill="#e6edf3" font-size="13" font-weight="500" text-anchor="start" dominant-baseline="middle">GDScript</text>
-    <text x="404" y="98" fill="#8b949e" font-size="12" font-weight="400" text-anchor="end" dominant-baseline="middle">4.5%</text>
-  <circle cx="21" cy="126" r="4.5" fill="#dea584"/>
-    <text x="32" y="126" fill="#e6edf3" font-size="13" font-weight="500" text-anchor="start" dominant-baseline="middle">Rust</text>
-    <text x="202" y="126" fill="#8b949e" font-size="12" font-weight="400" text-anchor="end" dominant-baseline="middle">4.4%</text>
-  <circle cx="223" cy="126" r="4.5" fill="#3572A5"/>
-    <text x="234" y="126" fill="#e6edf3" font-size="13" font-weight="500" text-anchor="start" dominant-baseline="middle">Python</text>
-    <text x="404" y="126" fill="#8b949e" font-size="12" font-weight="400" text-anchor="end" dominant-baseline="middle">4.3%</text>
-  <circle cx="21" cy="154" r="4.5" fill="#4F5D95"/>
-    <text x="32" y="154" fill="#e6edf3" font-size="13" font-weight="500" text-anchor="start" dominant-baseline="middle">PHP</text>
+    <text x="404" y="70" fill="#8b949e" font-size="12" font-weight="400" text-anchor="end" dominant-baseline="middle">13.2%</text>
+  <circle cx="21" cy="98" r="4.5" fill="#00ADD8"/>
+    <text x="32" y="98" fill="#e6edf3" font-size="13" font-weight="500" text-anchor="start" dominant-baseline="middle">Go</text>
+    <text x="202" y="98" fill="#8b949e" font-size="12" font-weight="400" text-anchor="end" dominant-baseline="middle">6.9%</text>
+  <circle cx="223" cy="98" r="4.5" fill="#563d7c"/>
+    <text x="234" y="98" fill="#e6edf3" font-size="13" font-weight="500" text-anchor="start" dominant-baseline="middle">CSS</text>
+    <text x="404" y="98" fill="#8b949e" font-size="12" font-weight="400" text-anchor="end" dominant-baseline="middle">5.6%</text>
+  <circle cx="21" cy="126" r="4.5" fill="#0969da"/>
+    <text x="32" y="126" fill="#e6edf3" font-size="13" font-weight="500" text-anchor="start" dominant-baseline="middle">GDScript</text>
+    <text x="202" y="126" fill="#8b949e" font-size="12" font-weight="400" text-anchor="end" dominant-baseline="middle">4.0%</text>
+  <circle cx="223" cy="126" r="4.5" fill="#dea584"/>
+    <text x="234" y="126" fill="#e6edf3" font-size="13" font-weight="500" text-anchor="start" dominant-baseline="middle">Rust</text>
+    <text x="404" y="126" fill="#8b949e" font-size="12" font-weight="400" text-anchor="end" dominant-baseline="middle">3.9%</text>
+  <circle cx="21" cy="154" r="4.5" fill="#3572A5"/>
+    <text x="32" y="154" fill="#e6edf3" font-size="13" font-weight="500" text-anchor="start" dominant-baseline="middle">Python</text>
     <text x="202" y="154" fill="#8b949e" font-size="12" font-weight="400" text-anchor="end" dominant-baseline="middle">3.8%</text>
-  <circle cx="223" cy="154" r="4.5" fill="#178600"/>
-    <text x="234" y="154" fill="#e6edf3" font-size="13" font-weight="500" text-anchor="start" dominant-baseline="middle">C#</text>
-    <text x="404" y="154" fill="#8b949e" font-size="12" font-weight="400" text-anchor="end" dominant-baseline="middle">1.9%</text>
+  <circle cx="223" cy="154" r="4.5" fill="#4F5D95"/>
+    <text x="234" y="154" fill="#e6edf3" font-size="13" font-weight="500" text-anchor="start" dominant-baseline="middle">PHP</text>
+    <text x="404" y="154" fill="#8b949e" font-size="12" font-weight="400" text-anchor="end" dominant-baseline="middle">3.4%</text>
 </svg>
